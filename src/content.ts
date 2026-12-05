@@ -169,12 +169,12 @@ export const projects: Project[] = [
     confidential: true,
     tagline: { fr: 'Suivi mensuel d’activité hors ligne, PC + Android', en: 'Offline monthly activity tracking, desktop + Android' },
     text: {
-      fr: 'Application de suivi mensuel d’activité pour une administration organisée en unités et en sites : saisie mensuelle dans une grille type Excel, import de fichiers Excel, totaux identiques au tableur, classement sur 100 avec critères pondérés, comparaison entre unités et entre périodes, rapports PDF et Word. Sans réseau : les postes de saisie envoient des fichiers chiffrés au poste central, et une application Android en lecture seule ouvre un fichier chiffré avec un code. Interface en arabe.',
-      en: 'Monthly activity tracking app for an administration organised in units and sites: monthly entry in an Excel-like grid, Excel file import, totals identical to the spreadsheet, weighted ranking out of 100, comparison between units and between periods, PDF and Word reports. No network needed: entry stations send encrypted files to the central station, and a read-only Android app opens an encrypted file with a code. Arabic interface.',
+      fr: 'Application de suivi mensuel d’activité pour une administration organisée en unités et en sites : saisie mensuelle dans une grille type Excel, import de fichiers Excel, totaux identiques au tableur, classement sur 100 avec critères pondérés, comparaison entre unités et entre périodes, rapports PDF et Word modifiables avant impression. Sans réseau : les postes de saisie envoient des fichiers chiffrés au poste central, qui leur renvoie ses propres chiffres à consulter, et une application Android en lecture seule ouvre un fichier chiffré avec un code. Interface en arabe.',
+      en: 'Monthly activity tracking app for an administration organised in units and sites: monthly entry in an Excel-like grid, Excel file import, totals identical to the spreadsheet, weighted ranking out of 100, comparison between units and between periods, PDF and Word reports editable before printing. No network needed: entry stations send encrypted files to the central station, which sends its own figures back for viewing, and a read-only Android app opens an encrypted file with a code. Arabic interface.',
     },
     highlights: {
-      fr: ['100 % hors ligne, fichiers chiffrés AES-256', 'app Android : mêmes calculs que le PC', 'licence signée, sauvegardes chiffrées', '680+ tests automatisés'],
-      en: ['100% offline, AES-256 encrypted files', 'Android app: same calculations as desktop', 'signed licence, encrypted backups', '680+ automated tests'],
+      fr: ['100 % hors ligne, fichiers chiffrés AES-256', 'app Android : mêmes calculs que le PC', 'mise à jour sans perte de données, sauvegardes chiffrées', '720+ tests automatisés'],
+      en: ['100% offline, AES-256 encrypted files', 'Android app: same calculations as desktop', 'updates without data loss, encrypted backups', '720+ automated tests'],
     },
     tags: ['Electron', 'React 19', 'Express 5', 'MongoDB', 'Capacitor', 'RTL'],
   },
